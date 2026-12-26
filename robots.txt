@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /admin.html
 
 Sitemap: https://sialpropertyadviser.netlify.app/sitemap.xml
